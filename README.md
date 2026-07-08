@@ -8,9 +8,9 @@ Estudante de Análise e Desenvolvimento de Sistemas e profissional técnico de c
 -  Buscando transição de carreira para o setor de TI/Software.
 
 Ferramentas e Tecnologias
-- Linguagens: C, JavaScript.
+- Linguagens: C.
 - Infraestrutura & Redes: Cabeamento estruturado, Redes IP, Protocolo Dante, CFTV/NVR.
-- Sistemas: Linux, Windows Server, Genetec Omnicast.
+- Sistemas: Linux.
 
 Estatísticas do GitHub
 ![Estatísticas do David](https://github-readme-stats.vercel.app/api?username=davidddsdutra-byte&show_icons=true&theme=dark&include_all_commits=true&count_private=true)
